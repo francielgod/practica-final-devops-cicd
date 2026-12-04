@@ -1,0 +1,16 @@
+{
+  "name": "practica-final-devops-cicd",
+  "version": "1.0.0",
+  "description": "Practica Final DevOps CI/CD con Node.js, Docker, GitHub Actions y Render",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
